@@ -8,6 +8,8 @@ The New Commands Handler, also called TNCH, is a command handling library that u
 
 What goes into a command?
 
+Implementation Basics
+
 More about commands.yml
 
 Command Executors

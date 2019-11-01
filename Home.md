@@ -10,7 +10,9 @@ Below you'll find everything you'll need to successfully utilize TNCH to its ful
 
 ## What goes into a command?
 
-Parts of a Command
+[Parts of a Command](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Parts-of-a-Command)
+
+[Parts of a Parameter](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Parts-of-a-Parameter)
 
 commands.yml Anatomy
 
@@ -20,6 +22,6 @@ Command Executors
 
 Tab Completers
 
-Command Translator
+[Command Translator](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Command-Translator)
 
-Command Permission Handler
+[Command Permission Handler](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Command-Permission-Handler)

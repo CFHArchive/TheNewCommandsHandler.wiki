@@ -6,11 +6,15 @@ The New Commands Handler, also called TNCH, is a command handling library that u
 
 # Implementing
 
-What goes into a command?
+Below you'll find everything you'll need to successfully utilize TNCH to its fullest potential.
+
+## What goes into a command?
+
+Parts of a Command
+
+commands.yml Anatomy
 
 Implementation Basics
-
-More about commands.yml
 
 Command Executors
 

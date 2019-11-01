@@ -18,7 +18,7 @@ commands.yml Anatomy
 
 Implementation Basics
 
-Command Executors
+[Command Executors](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Command-Executors)
 
 [Tab Completers](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Tab-Completer)
 

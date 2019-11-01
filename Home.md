@@ -20,7 +20,7 @@ Implementation Basics
 
 Command Executors
 
-Tab Completers
+[Tab Completers](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Tab-Completer)
 
 [Command Translator](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Command-Translator)
 

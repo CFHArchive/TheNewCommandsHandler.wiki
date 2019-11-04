@@ -14,7 +14,7 @@ Below you'll find everything you'll need to successfully utilize TNCH to its ful
 
 [Parts of a Parameter](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Parts-of-a-Parameter)
 
-Implementation Basics
+[Implementing TNCH](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Implementation)
 
 [Command Executors](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Command-Executors)
 

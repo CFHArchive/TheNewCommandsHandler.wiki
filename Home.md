@@ -10,11 +10,13 @@ Below you'll find everything you'll need to successfully utilize TNCH to its ful
 
 ## What goes into a command?
 
+[Creating a commands.yml File](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Creating-a-commands.yml-File)
+
+[Implementing TNCH](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Implementation)
+
 [Parts of a Command](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Parts-of-a-Command)
 
 [Parts of a Parameter](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Parts-of-a-Parameter)
-
-[Implementing TNCH](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Implementation)
 
 [Command Executors](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Command-Executors)
 

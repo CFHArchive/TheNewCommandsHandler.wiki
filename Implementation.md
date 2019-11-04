@@ -1,6 +1,9 @@
 # Implementation
   On this page, I'll describe how to successfully implement The New Commands Handler into your plugin from start to finish.
 
+## Before Going Further
+ Please make sure you have read [Creating a commands.yml](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Creating-a-commands.yml-File) before continuing to read this page. The commands.yml file is required for TNCH to work properly.
+
 ## Getting Started
   Before we're able to begin to implement TNCH, we must first reference it. I highly recommend using Maven for this. Before continuing with maven, remember to follow the [Github Maven Auth Guide](https://help.github.com/en/articles/configuring-apache-maven-for-use-with-github-package-registry#authenticating-to-github-package-registry).
 

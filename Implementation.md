@@ -43,7 +43,7 @@ CommandsHandler handler;
 ```
 
 ### Handling Command Execution
-  In order to activate command handling, we must call the CommandHandler's handle method. To do this we simply override JavaPlugin's onCommand method. The handle method utilizes the same parameters as onCommand. Here's how simple it is to handle tab completion.
+  In order to activate command handling, we must call the CommandHandler's handle method. To do this we simply override JavaPlugin's onCommand method. The handle method utilizes the same parameters as onCommand. Here's how simple it is to handle commands with TNCH.
 
 #### Examplanation
 

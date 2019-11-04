@@ -22,7 +22,7 @@
 If you don't use maven, you may still download the jar from the [packages page](https://github.com/TheNewEconomy/TheNewCommandsHandler/packages/).
 
 ## Into The Code
-  Now that we've setup our reference to TNCH, we're able to continue forward with actual code.
+  Now that we've setup our reference to TNCH, we're able to continue forward with actual code. A good thing to note is the javadocs for TNCH are located [here](http://tnedocs.net/).
 
 ### Initializing
   Begin

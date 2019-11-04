@@ -18,5 +18,5 @@
 | Messages.Command.Console             |                                                                            |
 | Messages.Command.Player              |                                                                            |
 | Messages.Command.InvalidPermission   |                                                                            |
-| Commands.<Name>.Alias                | Used to provide custom aliases from a source other than commands.yml.      |
-| Commands.<Name>.Description          | Used to provide custom descriptions from a source other than commands.yml. |
+| Commands.\<Name\>.Alias                | Used to provide custom aliases from a source other than commands.yml.      |
+| Commands.\<Name\>.Description          | Used to provide custom descriptions from a source other than commands.yml. |

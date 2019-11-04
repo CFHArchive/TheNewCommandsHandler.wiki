@@ -14,8 +14,6 @@ Below you'll find everything you'll need to successfully utilize TNCH to its ful
 
 [Parts of a Parameter](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Parts-of-a-Parameter)
 
-commands.yml Anatomy
-
 Implementation Basics
 
 [Command Executors](https://github.com/TheNewEconomy/TheNewCommandsHandler/wiki/Command-Executors)

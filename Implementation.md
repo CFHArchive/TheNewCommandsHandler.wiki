@@ -17,7 +17,7 @@
 <dependency>
   <groupId>net.tnemc</groupId>
   <artifactId>TNCH</artifactId>
-  <version>0.1.9.26</version>
+  <version>0.1.9.28</version>
 </dependency>
 ```
 
